@@ -2,6 +2,22 @@
  "usuario": "yuti",
  "diario": [
   {
+   "nombre": "Sad Girlz",
+   "anio": 2026,
+   "visto": "2026-12-01",
+   "rating": 3.5,
+   "rewatch": false,
+   "clave": "1610850827"
+  },
+  {
+   "nombre": "Clockwatchers",
+   "anio": 1997,
+   "visto": "2026-12-01",
+   "rating": 3,
+   "rewatch": false,
+   "clave": "1610849732"
+  },
+  {
    "nombre": "A Scanner Darkly",
    "anio": 2006,
    "visto": "2026-11-25",
@@ -3915,6 +3931,20 @@
   }
  ],
  "vistas": [
+  {
+   "nombre": "Clockwatchers",
+   "anio": 1997,
+   "slug": "clockwatchers",
+   "clave": "clockwatchers",
+   "uri": "https://letterboxd.com/film/clockwatchers/"
+  },
+  {
+   "nombre": "Sad Girlz",
+   "anio": 2026,
+   "slug": "sad-girlz",
+   "clave": "sad-girlz",
+   "uri": "https://letterboxd.com/film/sad-girlz/"
+  },
   {
    "nombre": "Godzilla Minus One",
    "anio": 2023,
@@ -13157,5 +13187,5 @@
    "orden": 488
   }
  ],
- "actualizado": "2026-11-25T21:49:18.902Z"
+ "actualizado": "2026-12-01T07:00:29.304Z"
 }
