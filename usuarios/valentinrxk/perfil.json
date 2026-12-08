@@ -2,6 +2,14 @@
  "usuario": "valentinrxk",
  "diario": [
   {
+   "nombre": "You Can See Everything",
+   "anio": 2026,
+   "visto": "2026-12-07",
+   "rating": null,
+   "rewatch": false,
+   "clave": "1620912178"
+  },
+  {
    "nombre": "Do the Right Thing",
    "anio": 1989,
    "visto": "2026-12-02",
@@ -3275,6 +3283,13 @@
   }
  ],
  "vistas": [
+  {
+   "nombre": "You Can See Everything",
+   "anio": 2026,
+   "slug": "you-can-see-everything",
+   "clave": "you-can-see-everything",
+   "uri": "https://letterboxd.com/film/you-can-see-everything/"
+  },
   {
    "nombre": "Do the Right Thing",
    "anio": 1989,
@@ -11607,5 +11622,5 @@
    "orden": 306
   }
  ],
- "actualizado": "2026-12-03T07:47:33.410Z"
+ "actualizado": "2026-12-08T18:45:23.179Z"
 }

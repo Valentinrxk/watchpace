@@ -2,6 +2,14 @@
  "usuario": "yuti",
  "diario": [
   {
+   "nombre": "You Can See Everything",
+   "anio": 2026,
+   "visto": "2026-12-08",
+   "rating": 4,
+   "rewatch": false,
+   "clave": "1620915522"
+  },
+  {
    "nombre": "Sad Girlz",
    "anio": 2026,
    "visto": "2026-12-01",
@@ -3931,6 +3939,13 @@
   }
  ],
  "vistas": [
+  {
+   "nombre": "You Can See Everything",
+   "anio": 2026,
+   "slug": "you-can-see-everything",
+   "clave": "you-can-see-everything",
+   "uri": "https://letterboxd.com/film/you-can-see-everything/"
+  },
   {
    "nombre": "Clockwatchers",
    "anio": 1997,
@@ -13187,5 +13202,5 @@
    "orden": 488
   }
  ],
- "actualizado": "2026-12-03T07:47:34.089Z"
+ "actualizado": "2026-12-08T18:45:23.638Z"
 }
