@@ -2,6 +2,30 @@
  "usuario": "yuti",
  "diario": [
   {
+   "nombre": "The Gallerist",
+   "anio": 2026,
+   "visto": "2026-12-09",
+   "rating": 1.5,
+   "rewatch": false,
+   "clave": "1623144955"
+  },
+  {
+   "nombre": "Buffy the Vampire Slayer",
+   "anio": 1992,
+   "visto": "2026-12-09",
+   "rating": 2,
+   "rewatch": false,
+   "clave": "1623066672"
+  },
+  {
+   "nombre": "Pleasantville",
+   "anio": 1998,
+   "visto": "2026-12-09",
+   "rating": 3,
+   "rewatch": false,
+   "clave": "1623064687"
+  },
+  {
    "nombre": "You Can See Everything",
    "anio": 2026,
    "visto": "2026-12-08",
@@ -3939,6 +3963,27 @@
   }
  ],
  "vistas": [
+  {
+   "nombre": "Pleasantville",
+   "anio": 1998,
+   "slug": "pleasantville",
+   "clave": "pleasantville",
+   "uri": "https://letterboxd.com/film/pleasantville/"
+  },
+  {
+   "nombre": "Buffy the Vampire Slayer",
+   "anio": 1992,
+   "slug": "buffy-the-vampire-slayer",
+   "clave": "buffy-the-vampire-slayer",
+   "uri": "https://letterboxd.com/film/buffy-the-vampire-slayer/"
+  },
+  {
+   "nombre": "The Gallerist",
+   "anio": 2026,
+   "slug": "the-gallerist-2026",
+   "clave": "the-gallerist-2026",
+   "uri": "https://letterboxd.com/film/the-gallerist-2026/"
+  },
   {
    "nombre": "You Can See Everything",
    "anio": 2026,
@@ -13202,5 +13247,5 @@
    "orden": 488
   }
  ],
- "actualizado": "2026-12-08T18:45:23.638Z"
+ "actualizado": "2026-12-09T21:19:52.351Z"
 }

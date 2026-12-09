@@ -89285,5 +89285,97 @@
    "alquiler": []
   },
   "actualizado": "2026-12-08T18:45:23.979Z"
+ },
+ "The Gallerist::2026": {
+  "tmdb": 1379537,
+  "titulo": "The Gallerist",
+  "original": "The Gallerist",
+  "sinopsis": "Una galerista desesperada por triunfar hace pasar un cadáver por arte y convierte su exposición en una arriesgada apuesta por la fama.",
+  "tagline": null,
+  "puntaje": 6.1,
+  "votos": 83,
+  "minutos": 94,
+  "generos": [
+   "Comedia",
+   "Drama"
+  ],
+  "paises": [
+   "US",
+   "FR"
+  ],
+  "idioma": "en",
+  "director": "Cathy Yan",
+  "directorId": 1936668,
+  "reparto": [
+   "Natalie Portman",
+   "Jenna Ortega",
+   "Catherine Zeta-Jones",
+   "Da'Vine Joy Randolph",
+   "Zach Galifianakis"
+  ],
+  "repartoIds": [
+   524,
+   974169,
+   1922,
+   1180099,
+   58225
+  ],
+  "popularidad": 89.5425,
+  "poster": "/nUtibT5DJzOUOBbBHcVquRnmEqI.jpg",
+  "backdrop": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+  "proveedores": {
+   "suscripcion": [
+    "Netflix"
+   ],
+   "gratis": [],
+   "alquiler": []
+  },
+  "actualizado": "2026-12-09T21:19:52.592Z"
+ },
+ "Buffy the Vampire Slayer::1992": {
+  "tmdb": 10206,
+  "titulo": "Buffy, la cazavampiros",
+  "original": "Buffy the Vampire Slayer",
+  "sinopsis": "Buffy (Kristy Swanson) es una popular animadora del equipo de fútbol americano del Hemery High School en Los Angeles cuando es abordada por un hombre llamado Merrick Jamison-Smythe (Donald Sutherland), que la informa de que ella es la Cazadora, una joven elegida para tener habilidades especiales y destinada a luchar contra los vampiros. Ella admite que ha tenido sueños sobre Cazadoras anteriores y finalmente acepta lo que es. Junto a Pike (Luke Perry), un perdedor que se convierte en la \"Dama en apuros\", siendo rescatado por Buffy numerosas veces, y sobre el que siente cierta atracción sexual. Después de un corto entrenamiento, entra en conflicto con un Rey Vampiro local llamado Lothos (Rutger Hauer), quien ha asesinado a numerosas Cazadoras anteriores, y que poco después mata a Merrick.",
+  "tagline": null,
+  "puntaje": 5.6,
+  "votos": 970,
+  "minutos": 85,
+  "generos": [
+   "Acción",
+   "Comedia",
+   "Terror"
+  ],
+  "paises": [
+   "US"
+  ],
+  "idioma": "en",
+  "director": "Fran Rubel Kuzui",
+  "directorId": 64170,
+  "reparto": [
+   "Kristy Swanson",
+   "Donald Sutherland",
+   "Paul Reubens",
+   "Rutger Hauer",
+   "Luke Perry"
+  ],
+  "repartoIds": [
+   56128,
+   55636,
+   5129,
+   585,
+   8395
+  ],
+  "popularidad": 4.4959,
+  "poster": "/irVHcRIANEW62k7hwCWQKO5TsBF.jpg",
+  "backdrop": "/qMf1MuY9u6BfBYTscEjWbIlWMrg.jpg",
+  "proveedores": {
+   "suscripcion": [
+    "Disney Plus"
+   ],
+   "gratis": [],
+   "alquiler": []
+  },
+  "actualizado": "2026-12-09T21:19:52.594Z"
  }
 }
