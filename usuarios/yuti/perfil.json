@@ -2,6 +2,14 @@
  "usuario": "yuti",
  "diario": [
   {
+   "nombre": "Sorry, Baby",
+   "anio": 2025,
+   "visto": "2026-12-10",
+   "rating": 3.5,
+   "rewatch": false,
+   "clave": "1624811956"
+  },
+  {
    "nombre": "The Gallerist",
    "anio": 2026,
    "visto": "2026-12-09",
@@ -3963,6 +3971,13 @@
   }
  ],
  "vistas": [
+  {
+   "nombre": "Sorry, Baby",
+   "anio": 2025,
+   "slug": "sorry-baby-2025",
+   "clave": "sorry-baby-2025",
+   "uri": "https://letterboxd.com/film/sorry-baby-2025/"
+  },
   {
    "nombre": "Pleasantville",
    "anio": 1998,
@@ -13247,5 +13262,5 @@
    "orden": 488
   }
  ],
- "actualizado": "2026-12-09T21:19:52.351Z"
+ "actualizado": "2026-12-11T05:57:57.131Z"
 }
