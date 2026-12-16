@@ -89377,5 +89377,106 @@
    "alquiler": []
   },
   "actualizado": "2026-12-09T21:19:52.594Z"
+ },
+ "Song of the Sea::2014": {
+  "tmdb": 110416,
+  "titulo": "La canción del mar",
+  "original": "Song of the Sea",
+  "sinopsis": "Ben y Saoirse son dos hermanos que viven en un faro de una isla junto a su padre que, para protegerlos de los peligros del mar, los envía con su abuela a la ciudad. Allí Ben descubre que su hermana pequeña es una Selkie, un hada del mar, una niña-foca que cantando puede liberar a los Seres Mágicos del sortilegio que les hizo la Bruja de los Búhos. Juntos emprenderán un viaje fantástico.",
+  "tagline": "Deja que el canto del mar mueva tu corazón...",
+  "puntaje": 8,
+  "votos": 1672,
+  "minutos": 93,
+  "generos": [
+   "Familia",
+   "Animación",
+   "Fantasía"
+  ],
+  "paises": [
+   "IE",
+   "LU",
+   "BE",
+   "DK",
+   "GB",
+   "FR"
+  ],
+  "idioma": "en",
+  "director": "Tomm Moore",
+  "directorId": 96676,
+  "reparto": [
+   "David Rawle",
+   "Brendan Gleeson",
+   "Lisa Hannigan",
+   "Fionnula Flanagan",
+   "Lucy O'Connell"
+  ],
+  "repartoIds": [
+   1326568,
+   2039,
+   1326574,
+   58068,
+   1442866
+  ],
+  "popularidad": 5.1722,
+  "poster": "/5JuW5B0UnD1ihhRXJdZbuvfrgcS.jpg",
+  "backdrop": "/mVLZvSe1Aa8CFKx0cInTamVZJrW.jpg",
+  "proveedores": {
+   "suscripcion": [],
+   "gratis": [],
+   "alquiler": [
+    "Apple TV Store",
+    "Claro video",
+    "Amazon Video"
+   ]
+  },
+  "actualizado": "2026-12-16T07:02:08.054Z"
+ },
+ "Something Old, Something New, Something Borrowed::2024": {
+  "tmdb": 898271,
+  "titulo": "Algo viejo, algo nuevo, algo prestado",
+  "original": "Algo viejo, algo nuevo, algo prestado",
+  "sinopsis": "Los Felpeto administran desde hace varias décadas un negocio de apuestas clandestinas. Desde que su padre murió, Maribel y su madre, Alejandra, quedaron a cargo de la compleja empresa familiar. Una noche, Maribel cree confirmar una sospecha de años: su padre tenía una familia paralela y un hijo no reconocido; un tal Facundo. Maribel agrega a Facundo a Facebook con una identidad falsa. Flirtean un poco y rápidamente comienzan a verse.",
+  "tagline": null,
+  "puntaje": 7.1,
+  "votos": 4,
+  "minutos": 100,
+  "generos": [
+   "Drama"
+  ],
+  "paises": [
+   "AR",
+   "ES",
+   "PT"
+  ],
+  "idioma": "es",
+  "director": "Hernán Rosselli",
+  "directorId": 1373464,
+  "reparto": [
+   "Maribel Felpeto",
+   "Alejandra Cánepa",
+   "Leandro Menéndez",
+   "Juliana Simoes Risso",
+   "Javier Abril Rotger"
+  ],
+  "repartoIds": [
+   4772340,
+   4772341,
+   6173289,
+   1373461,
+   2201820
+  ],
+  "popularidad": 0.5955,
+  "poster": "/1UzC8PhVIohmFCGvWmzzzcGhUt2.jpg",
+  "backdrop": "/oDEUj4QI8o0aFb1qc9NFsocB9lH.jpg",
+  "proveedores": {
+   "suscripcion": [
+    "HBO Max"
+   ],
+   "gratis": [
+    "MovistarTV"
+   ],
+   "alquiler": []
+  },
+  "actualizado": "2026-12-16T07:02:08.059Z"
  }
 }
