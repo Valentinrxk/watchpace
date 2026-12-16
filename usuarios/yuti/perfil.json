@@ -2,6 +2,14 @@
  "usuario": "yuti",
  "diario": [
   {
+   "nombre": "Adaptation.",
+   "anio": 2002,
+   "visto": "2026-12-16",
+   "rating": 4,
+   "rewatch": false,
+   "clave": "1633522165"
+  },
+  {
    "nombre": "Do the Right Thing",
    "anio": 1989,
    "visto": "2026-12-15",
@@ -3987,6 +3995,13 @@
   }
  ],
  "vistas": [
+  {
+   "nombre": "Adaptation.",
+   "anio": 2002,
+   "slug": "adaptation",
+   "clave": "adaptation",
+   "uri": "https://letterboxd.com/film/adaptation/"
+  },
   {
    "nombre": "Martin (Hache)",
    "anio": 1997,
@@ -13268,5 +13283,5 @@
    "orden": 485
   }
  ],
- "actualizado": "2026-12-16T07:02:07.555Z"
+ "actualizado": "2026-12-16T18:59:07.068Z"
 }

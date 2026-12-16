@@ -2,6 +2,14 @@
  "usuario": "valentinrxk",
  "diario": [
   {
+   "nombre": "Adaptation.",
+   "anio": 2002,
+   "visto": "2026-12-16",
+   "rating": 3.5,
+   "rewatch": false,
+   "clave": "1633630240"
+  },
+  {
    "nombre": "Martin (Hache)",
    "anio": 1997,
    "visto": "2026-12-15",
@@ -3307,6 +3315,13 @@
   }
  ],
  "vistas": [
+  {
+   "nombre": "Adaptation.",
+   "anio": 2002,
+   "slug": "adaptation",
+   "clave": "adaptation",
+   "uri": "https://letterboxd.com/film/adaptation/"
+  },
   {
    "nombre": "Suspiria",
    "anio": 2018,
@@ -11651,5 +11666,5 @@
    "orden": 304
   }
  ],
- "actualizado": "2026-12-16T07:01:44.095Z"
+ "actualizado": "2026-12-16T18:59:06.475Z"
 }
