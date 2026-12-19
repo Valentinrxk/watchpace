@@ -2,6 +2,14 @@
  "usuario": "valentinrxk",
  "diario": [
   {
+   "nombre": "Skins",
+   "anio": 2017,
+   "visto": "2026-12-19",
+   "rating": null,
+   "rewatch": false,
+   "clave": "1639722974"
+  },
+  {
    "nombre": "Adaptation.",
    "anio": 2002,
    "visto": "2026-12-16",
@@ -3315,6 +3323,13 @@
   }
  ],
  "vistas": [
+  {
+   "nombre": "Skins",
+   "anio": 2017,
+   "slug": "skins-2017",
+   "clave": "skins-2017",
+   "uri": "https://letterboxd.com/film/skins-2017/"
+  },
   {
    "nombre": "Adaptation.",
    "anio": 2002,
@@ -11666,5 +11681,5 @@
    "orden": 304
   }
  ],
- "actualizado": "2026-12-16T18:59:06.475Z"
+ "actualizado": "2026-12-19T19:53:00.595Z"
 }

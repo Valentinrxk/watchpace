@@ -89478,5 +89478,51 @@
    "alquiler": []
   },
   "actualizado": "2026-12-16T07:02:08.059Z"
+ },
+ "Skins::2017": {
+  "tmdb": 435707,
+  "titulo": "Pieles",
+  "original": "Pieles",
+  "sinopsis": "Sigue la historia de personas físicamente diferentes que, por ese motivo, se han visto obligadas a esconderse, recluirse o unirse entre ellas. Nadie elige cómo nace, pero la apariencia física nos condiciona para con la sociedad, aunque no la hayamos elegido nosotros.",
+  "tagline": "Una Película de Eduardo Casanova",
+  "puntaje": 6.4,
+  "votos": 593,
+  "minutos": 77,
+  "generos": [
+   "Drama",
+   "Comedia",
+   "Fantasía"
+  ],
+  "paises": [
+   "ES"
+  ],
+  "idioma": "es",
+  "director": "Eduardo Casanova",
+  "directorId": 931271,
+  "reparto": [
+   "Ana Polvorosa",
+   "Carmen Machi",
+   "Macarena Gómez",
+   "Candela Peña",
+   "Jon Kortajarena"
+  ],
+  "repartoIds": [
+   138716,
+   102222,
+   67052,
+   958,
+   1316023
+  ],
+  "popularidad": 1.523,
+  "poster": "/bA66jSLXsKXsMu1K0LylDWKxkNf.jpg",
+  "backdrop": "/2clFQ5Spg1DwX1gcVWTHAqXgnlP.jpg",
+  "proveedores": {
+   "suscripcion": [
+    "Netflix"
+   ],
+   "gratis": [],
+   "alquiler": []
+  },
+  "actualizado": "2026-12-19T19:53:02.509Z"
  }
 }
