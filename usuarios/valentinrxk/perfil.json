@@ -2,6 +2,14 @@
  "usuario": "valentinrxk",
  "diario": [
   {
+   "nombre": "Black Dynamite",
+   "anio": 2009,
+   "visto": "2026-12-23",
+   "rating": 5,
+   "rewatch": false,
+   "clave": "1648762035"
+  },
+  {
    "nombre": "Skins",
    "anio": 2017,
    "visto": "2026-12-19",
@@ -3323,6 +3331,13 @@
   }
  ],
  "vistas": [
+  {
+   "nombre": "Black Dynamite",
+   "anio": 2009,
+   "slug": "black-dynamite",
+   "clave": "black-dynamite",
+   "uri": "https://letterboxd.com/film/black-dynamite/"
+  },
   {
    "nombre": "Skins",
    "anio": 2017,
@@ -11681,5 +11696,5 @@
    "orden": 304
   }
  ],
- "actualizado": "2026-12-19T19:53:00.595Z"
+ "actualizado": "2026-12-23T19:07:21.402Z"
 }
