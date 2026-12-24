@@ -10,6 +10,14 @@
    "clave": "1648762035"
   },
   {
+   "nombre": "Barreda",
+   "anio": 2026,
+   "visto": "2026-12-23",
+   "rating": 2.5,
+   "rewatch": false,
+   "clave": "1650156563"
+  },
+  {
    "nombre": "Skins",
    "anio": 2017,
    "visto": "2026-12-19",
@@ -3331,6 +3339,13 @@
   }
  ],
  "vistas": [
+  {
+   "nombre": "Barreda",
+   "anio": 2026,
+   "slug": "barreda",
+   "clave": "barreda",
+   "uri": "https://letterboxd.com/film/barreda/"
+  },
   {
    "nombre": "Black Dynamite",
    "anio": 2009,
@@ -11696,5 +11711,5 @@
    "orden": 304
   }
  ],
- "actualizado": "2026-12-23T19:07:21.402Z"
+ "actualizado": "2026-12-24T08:58:52.030Z"
 }

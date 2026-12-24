@@ -89524,5 +89524,51 @@
    "alquiler": []
   },
   "actualizado": "2026-12-19T19:53:02.509Z"
+ },
+ "Barreda::2026": {
+  "tmdb": 1471168,
+  "titulo": "Barreda",
+  "original": "Barreda",
+  "sinopsis": "Película basada en uno de los crímenes más impactantes de la historia de Argentina. En 1992, Ricardo Barreda, un dentista de aspecto inofensivo, asesinó brutalmente a su mujer, a su suegra y a sus dos hijas adultas en el domicilio familiar. Presentándose a sí mismo como una víctima, Ricardo Barreda desató una tormenta mediática y avivó un escándalo nacional.",
+  "tagline": null,
+  "puntaje": 7.1,
+  "votos": 103,
+  "minutos": 105,
+  "generos": [
+   "Drama",
+   "Crimen",
+   "Historia"
+  ],
+  "paises": [
+   "AR"
+  ],
+  "idioma": "es",
+  "director": "Daniela Goggi",
+  "directorId": 3729192,
+  "reparto": [
+   "Luis Machín",
+   "Carla Peterson",
+   "Mercedes Morán",
+   "Maite Lanata",
+   "Margarita Páez"
+  ],
+  "repartoIds": [
+   225408,
+   562364,
+   18499,
+   1061040,
+   2634028
+  ],
+  "popularidad": 2.9193,
+  "poster": "/a25CyXmPJx6SrVFA9yirJTL9iAH.jpg",
+  "backdrop": "/4pXBWLKMew7Xmtq3OgMQxTHp060.jpg",
+  "proveedores": {
+   "suscripcion": [
+    "Amazon Prime Video"
+   ],
+   "gratis": [],
+   "alquiler": []
+  },
+  "actualizado": "2026-12-24T08:58:52.981Z"
  }
 }
