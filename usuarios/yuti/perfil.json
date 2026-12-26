@@ -2,6 +2,14 @@
  "usuario": "yuti",
  "diario": [
   {
+   "nombre": "Black Dynamite",
+   "anio": 2009,
+   "visto": "2026-12-25",
+   "rating": 4,
+   "rewatch": false,
+   "clave": "1654154707"
+  },
+  {
    "nombre": "Adaptation.",
    "anio": 2002,
    "visto": "2026-12-16",
@@ -3995,6 +4003,13 @@
   }
  ],
  "vistas": [
+  {
+   "nombre": "Black Dynamite",
+   "anio": 2009,
+   "slug": "black-dynamite",
+   "clave": "black-dynamite",
+   "uri": "https://letterboxd.com/film/black-dynamite/"
+  },
   {
    "nombre": "Adaptation.",
    "anio": 2002,
@@ -13283,5 +13298,5 @@
    "orden": 485
   }
  ],
- "actualizado": "2026-12-24T08:58:52.616Z"
+ "actualizado": "2026-12-26T02:25:03.253Z"
 }
