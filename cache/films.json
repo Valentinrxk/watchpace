@@ -89570,5 +89570,50 @@
    "alquiler": []
   },
   "actualizado": "2026-12-24T08:58:52.981Z"
+ },
+ "The Further Mis-Adventures of Cliff Booth::2026": {
+  "tmdb": 1457866,
+  "titulo": "Las nuevas desventuras de Cliff Booth",
+  "original": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+  "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+  "tagline": null,
+  "puntaje": 7.2,
+  "votos": 610,
+  "minutos": 141,
+  "generos": [
+   "Comedia",
+   "Crimen"
+  ],
+  "paises": [
+   "US"
+  ],
+  "idioma": "en",
+  "director": "David Fincher",
+  "directorId": 7467,
+  "reparto": [
+   "Brad Pitt",
+   "Elizabeth Debicki",
+   "Scott Caan",
+   "Yahya Abdul-Mateen II",
+   "Carla Gugino"
+  ],
+  "repartoIds": [
+   287,
+   1133349,
+   1894,
+   1639847,
+   17832
+  ],
+  "popularidad": 187.7709,
+  "poster": "/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
+  "backdrop": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+  "proveedores": {
+   "suscripcion": [
+    "Netflix"
+   ],
+   "gratis": [],
+   "alquiler": []
+  },
+  "actualizado": "2027-01-02T06:44:07.526Z"
  }
 }

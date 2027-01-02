@@ -2,6 +2,14 @@
  "usuario": "valentinrxk",
  "diario": [
   {
+   "nombre": "The Further Mis-Adventures of Cliff Booth",
+   "anio": 2026,
+   "visto": "2027-01-01",
+   "rating": 2,
+   "rewatch": false,
+   "clave": "1673194638"
+  },
+  {
    "nombre": "Black Dynamite",
    "anio": 2009,
    "visto": "2026-12-23",
@@ -3339,6 +3347,13 @@
   }
  ],
  "vistas": [
+  {
+   "nombre": "The Further Mis-Adventures of Cliff Booth",
+   "anio": 2026,
+   "slug": "the-further-mis-adventures-of-cliff-booth",
+   "clave": "the-further-mis-adventures-of-cliff-booth",
+   "uri": "https://letterboxd.com/film/the-further-mis-adventures-of-cliff-booth/"
+  },
   {
    "nombre": "Barreda",
    "anio": 2026,
@@ -11711,5 +11726,5 @@
    "orden": 304
   }
  ],
- "actualizado": "2026-12-26T02:25:02.890Z"
+ "actualizado": "2027-01-02T06:44:06.894Z"
 }
